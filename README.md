@@ -108,6 +108,7 @@ A curated collection of the best free AI tools for developers, designers, studen
 | Tability AI | [tability.io](https://tability.io) |
 | Motion AI | [usemotion.com](https://usemotion.com) |
 | Superhuman AI | [superhuman.com](https://superhuman.com) |
+| ResumeAI | [withresumeai.com](https://withresumeai.com) |
 | Tability | [tability.io](https://tability.io) |
 | GodMode AI | [godmode.ai](https://godmode.ai) |
 
