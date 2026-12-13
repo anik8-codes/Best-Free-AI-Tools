@@ -75,6 +75,7 @@ A curated collection of the best free AI tools for developers, designers, studen
 | ElevenLabs | [elevenlabs.io](https://elevenlabs.io) |
 | TTSMaker | [ttsmaker.com](https://ttsmaker.com) |
 | Adobe Podcast AI | [podcast.adobe.com](https://podcast.adobe.com) |
+| RemoveVocals.app | [removevocals.app](https://removevocals.app/) |
 
 ---
 
