@@ -41,6 +41,7 @@ A curated collection of the best free AI tools for developers, designers, studen
 | NotebookLM | [notebooklm.google](https://notebooklm.google) |
 | Perplexity | [perplexity.ai](https://perplexity.ai) |
 | ExplainDev | [explain.dev](https://explain.dev) |
+| ReMynd | [remyndai.com](https://remyndai.com) |
 
 ---
 
